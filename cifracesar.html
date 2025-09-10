@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Cifra de César</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Cifra de César</h1>
+    </header>
+
+    <main>
+        <!-- Entrada de texto -->
+        <textarea id="texto" placeholder="Digite seu texto..."></textarea>
+
+        <!-- Escolha do deslocamento -->
+        <input type="number" id="desloc" value="3" min="1" max="25">
+
+        <!-- Botões -->
+        <div class="botoes">
+            <button onclick="cifrar()">Criptografar</button>
+            <button onclick="decifrar()">Descriptografar</button>
+        </div>
+
+        <!-- Saída -->
+        <textarea id="saida" placeholder="Resultado..." readonly></textarea>
+    </main>
+
+    <footer>
+        <p>Em desenvolvimento🚀</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
